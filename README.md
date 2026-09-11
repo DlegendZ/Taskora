@@ -18,6 +18,26 @@ A team project management web app for creating workspaces, assigning tasks, trac
 
 ---
 
+## Screenshots
+
+| Sign in | Sign up |
+|---|---|
+| ![Sign in page](Documents/Screenshots/login.png) | ![Sign up page](Documents/Screenshots/signup.png) |
+
+<!--
+Add more screenshots of the logged-in app here, e.g.:
+
+| Dashboard | Project board |
+|---|---|
+| ![Dashboard](Documents/Screenshots/dashboard.png) | ![Project board](Documents/Screenshots/project.png) |
+
+| Task detail | Activity log |
+|---|---|
+| ![Task detail](Documents/Screenshots/task.png) | ![Activity log](Documents/Screenshots/activity.png) |
+-->
+
+---
+
 ## Tech Stack
 
 | Layer | Technology |
